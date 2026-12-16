@@ -13,12 +13,12 @@
   <defs><linearGradient id="barGrad" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8957e5"/><stop offset="1" stop-color="#c297ff"/></linearGradient></defs>
   <rect x="0.5" y="0.5" width="839" height="419" rx="10" fill="#0d1117" stroke="#3b2d5c"/>
   <text x="24" y="36" class="title">HIR0-728 · GitHub Activity</text>
-  <text x="816" y="36" class="meta" text-anchor="end">直近1年 1,059 contributions</text>
+  <text x="816" y="36" class="meta" text-anchor="end">直近1年 1,082 contributions</text>
   <text x="816" y="52" class="meta" text-anchor="end"><tspan fill="#c297ff">▮</tspan> 期間別　<tspan fill="#f0a8ff">―</tspan> 累計</text>
   
   <g>
     <text x="24" y="78" class="subtitle">Weekly · 直近26週</text>
-    <text x="816" y="78" class="axis" text-anchor="end">期間合計 617</text>
+    <text x="816" y="78" class="axis" text-anchor="end">期間合計 640</text>
     <line x1="24" y1="209" x2="816" y2="209" stroke="#231c33"/>
     <line x1="24" y1="92" x2="816" y2="92" stroke="#231c33" stroke-dasharray="3 3"/>
     <rect class="bar" style="animation-delay:0.00s" x="30.1" y="195.2" width="18.3" height="13.8" rx="2" fill="url(#barGrad)"><title>6/18: 11</title></rect>
@@ -46,14 +46,14 @@
     <rect class="bar" style="animation-delay:0.44s" x="700.2" y="159.9" width="18.3" height="49.1" rx="2" fill="url(#barGrad)"><title>11/19: 39</title></rect>
     <rect class="bar" style="animation-delay:0.46s" x="730.7" y="97.0" width="18.3" height="112.0" rx="2" fill="url(#barGrad)"><title>11/26: 89</title></rect>
     <rect class="bar" style="animation-delay:0.48s" x="761.2" y="92.0" width="18.3" height="117.0" rx="2" fill="url(#barGrad)"><title>12/3: 93</title></rect>
-    <rect class="bar" style="animation-delay:0.50s" x="791.6" y="157.4" width="18.3" height="51.6" rx="2" fill="url(#barGrad)"><title>12/10: 41</title></rect><text x="800.8" y="225" class="axis" text-anchor="middle">12/10</text>
-    <path class="line" d="M39.2,206.9 L69.7,202.2 L100.2,194.2 L130.6,192.1 L161.1,187.8 L191.5,176.8 L222.0,173.2 L252.5,170.9 L282.9,169.0 L313.4,164.6 L343.8,163.5 L374.3,161.2 L404.8,158.7 L435.2,155.9 L465.7,153.2 L496.2,153.2 L526.6,153.2 L557.1,153.2 L587.5,153.2 L618.0,153.1 L648.5,148.9 L678.9,141.7 L709.4,134.3 L739.8,117.4 L770.3,99.8 L800.8,92.0" fill="none" stroke="#f0a8ff" stroke-width="2" stroke-linejoin="round" pathLength="1"/>
+    <rect class="bar" style="animation-delay:0.50s" x="791.6" y="128.5" width="18.3" height="80.5" rx="2" fill="url(#barGrad)"><title>12/10: 64</title></rect><text x="800.8" y="225" class="axis" text-anchor="middle">12/10</text>
+    <path class="line" d="M39.2,207.0 L69.7,202.4 L100.2,194.7 L130.6,192.7 L161.1,188.5 L191.5,177.9 L222.0,174.4 L252.5,172.3 L282.9,170.4 L313.4,166.2 L343.8,165.1 L374.3,162.9 L404.8,160.6 L435.2,157.8 L465.7,155.3 L496.2,155.3 L526.6,155.3 L557.1,155.3 L587.5,155.3 L618.0,155.1 L648.5,151.0 L678.9,144.1 L709.4,137.0 L739.8,120.7 L770.3,103.7 L800.8,92.0" fill="none" stroke="#f0a8ff" stroke-width="2" stroke-linejoin="round" pathLength="1"/>
     <circle cx="800.8" cy="92.0" r="3" fill="#f0a8ff"/>
   </g>
   
   <g>
     <text x="24" y="254" class="subtitle">Monthly · 直近12か月</text>
-    <text x="816" y="254" class="axis" text-anchor="end">期間合計 1.0k</text>
+    <text x="816" y="254" class="axis" text-anchor="end">期間合計 1.1k</text>
     <line x1="24" y1="385" x2="816" y2="385" stroke="#231c33"/>
     <line x1="24" y1="268" x2="816" y2="268" stroke="#231c33" stroke-dasharray="3 3"/>
     <rect class="bar" style="animation-delay:0.00s" x="37.2" y="379.3" width="39.6" height="5.7" rx="2" fill="url(#barGrad)"><title>1月: 13</title></rect><text x="57.0" y="401" class="axis" text-anchor="middle">1月</text>
@@ -67,8 +67,8 @@
     <rect class="bar" style="animation-delay:0.16s" x="565.2" y="360.6" width="39.6" height="24.4" rx="2" fill="url(#barGrad)"><title>9月: 56</title></rect><text x="585.0" y="401" class="axis" text-anchor="middle">9月</text>
     <rect class="bar" style="animation-delay:0.18s" x="631.2" y="385.0" width="39.6" height="0.0" rx="2" fill="url(#barGrad)"><title>10月: 0</title></rect><text x="651.0" y="401" class="axis" text-anchor="middle">10月</text>
     <rect class="bar" style="animation-delay:0.20s" x="697.2" y="321.9" width="39.6" height="63.1" rx="2" fill="url(#barGrad)"><title>11月: 145</title></rect><text x="717.0" y="401" class="axis" text-anchor="middle">11月</text>
-    <rect class="bar" style="animation-delay:0.22s" x="763.2" y="307.6" width="39.6" height="77.4" rx="2" fill="url(#barGrad)"><title>12月: 178</title></rect><text x="783.0" y="401" class="axis" text-anchor="middle">12月</text>
-    <path class="line" d="M57.0,383.5 L123.0,382.1 L189.0,380.2 L255.0,374.9 L321.0,344.6 L387.0,334.3 L453.0,317.2 L519.0,310.6 L585.0,304.3 L651.0,304.3 L717.0,288.0 L783.0,268.0" fill="none" stroke="#f0a8ff" stroke-width="2" stroke-linejoin="round" pathLength="1"/>
+    <rect class="bar" style="animation-delay:0.22s" x="763.2" y="297.6" width="39.6" height="87.4" rx="2" fill="url(#barGrad)"><title>12月: 201</title></rect><text x="783.0" y="401" class="axis" text-anchor="middle">12月</text>
+    <path class="line" d="M57.0,383.6 L123.0,382.1 L189.0,380.3 L255.0,375.1 L321.0,345.5 L387.0,335.4 L453.0,318.6 L519.0,312.2 L585.0,306.1 L651.0,306.1 L717.0,290.1 L783.0,268.0" fill="none" stroke="#f0a8ff" stroke-width="2" stroke-linejoin="round" pathLength="1"/>
     <circle cx="783.0" cy="268.0" r="3" fill="#f0a8ff"/>
   </g>
 </svg>
