@@ -18,36 +18,36 @@
   
   <g>
     <text x="24" y="78" class="subtitle">Weekly · 直近26週</text>
-    <text x="816" y="78" class="axis" text-anchor="end">期間合計 784</text>
+    <text x="816" y="78" class="axis" text-anchor="end">期間合計 776</text>
     <line x1="24" y1="209" x2="816" y2="209" stroke="#231c33"/>
     <line x1="24" y1="92" x2="816" y2="92" stroke="#231c33" stroke-dasharray="3 3"/>
-    <rect class="bar" style="animation-delay:0.00s" x="30.1" y="151.1" width="18.3" height="57.9" rx="2" fill="url(#barGrad)"><title>7/1: 47</title></rect>
-    <rect class="bar" style="animation-delay:0.02s" x="60.6" y="189.3" width="18.3" height="19.7" rx="2" fill="url(#barGrad)"><title>7/8: 16</title></rect><text x="69.7" y="225" class="axis" text-anchor="middle">7/8</text>
-    <rect class="bar" style="animation-delay:0.04s" x="91.0" y="186.8" width="18.3" height="22.2" rx="2" fill="url(#barGrad)"><title>7/15: 18</title></rect>
-    <rect class="bar" style="animation-delay:0.06s" x="121.5" y="110.5" width="18.3" height="98.5" rx="2" fill="url(#barGrad)"><title>7/22: 80</title></rect>
-    <rect class="bar" style="animation-delay:0.08s" x="151.9" y="188.1" width="18.3" height="20.9" rx="2" fill="url(#barGrad)"><title>7/29: 17</title></rect>
-    <rect class="bar" style="animation-delay:0.10s" x="182.4" y="196.7" width="18.3" height="12.3" rx="2" fill="url(#barGrad)"><title>8/5: 10</title></rect><text x="191.5" y="225" class="axis" text-anchor="middle">8/5</text>
-    <rect class="bar" style="animation-delay:0.12s" x="212.9" y="196.7" width="18.3" height="12.3" rx="2" fill="url(#barGrad)"><title>8/12: 10</title></rect>
-    <rect class="bar" style="animation-delay:0.14s" x="243.3" y="163.4" width="18.3" height="45.6" rx="2" fill="url(#barGrad)"><title>8/19: 37</title></rect>
-    <rect class="bar" style="animation-delay:0.16s" x="273.8" y="195.5" width="18.3" height="13.5" rx="2" fill="url(#barGrad)"><title>8/26: 11</title></rect>
-    <rect class="bar" style="animation-delay:0.18s" x="304.2" y="195.5" width="18.3" height="13.5" rx="2" fill="url(#barGrad)"><title>9/2: 11</title></rect><text x="313.4" y="225" class="axis" text-anchor="middle">9/2</text>
-    <rect class="bar" style="animation-delay:0.20s" x="334.7" y="194.2" width="18.3" height="14.8" rx="2" fill="url(#barGrad)"><title>9/9: 12</title></rect>
-    <rect class="bar" style="animation-delay:0.22s" x="365.2" y="186.8" width="18.3" height="22.2" rx="2" fill="url(#barGrad)"><title>9/16: 18</title></rect>
-    <rect class="bar" style="animation-delay:0.24s" x="395.6" y="191.8" width="18.3" height="17.2" rx="2" fill="url(#barGrad)"><title>9/23: 14</title></rect>
-    <rect class="bar" style="animation-delay:0.26s" x="426.1" y="209.0" width="18.3" height="0.0" rx="2" fill="url(#barGrad)"><title>9/30: 0</title></rect><text x="435.2" y="225" class="axis" text-anchor="middle">9/30</text>
-    <rect class="bar" style="animation-delay:0.28s" x="456.6" y="209.0" width="18.3" height="0.0" rx="2" fill="url(#barGrad)"><title>10/7: 0</title></rect>
-    <rect class="bar" style="animation-delay:0.30s" x="487.0" y="209.0" width="18.3" height="0.0" rx="2" fill="url(#barGrad)"><title>10/14: 0</title></rect>
-    <rect class="bar" style="animation-delay:0.32s" x="517.5" y="209.0" width="18.3" height="0.0" rx="2" fill="url(#barGrad)"><title>10/21: 0</title></rect>
-    <rect class="bar" style="animation-delay:0.34s" x="547.9" y="207.8" width="18.3" height="1.2" rx="2" fill="url(#barGrad)"><title>10/28: 1</title></rect><text x="557.1" y="225" class="axis" text-anchor="middle">10/28</text>
-    <rect class="bar" style="animation-delay:0.36s" x="578.4" y="188.1" width="18.3" height="20.9" rx="2" fill="url(#barGrad)"><title>11/4: 17</title></rect>
-    <rect class="bar" style="animation-delay:0.38s" x="608.9" y="163.4" width="18.3" height="45.6" rx="2" fill="url(#barGrad)"><title>11/11: 37</title></rect>
-    <rect class="bar" style="animation-delay:0.40s" x="639.3" y="158.5" width="18.3" height="50.5" rx="2" fill="url(#barGrad)"><title>11/18: 41</title></rect>
-    <rect class="bar" style="animation-delay:0.42s" x="669.8" y="114.2" width="18.3" height="94.8" rx="2" fill="url(#barGrad)"><title>11/25: 77</title></rect><text x="678.9" y="225" class="axis" text-anchor="middle">11/25</text>
-    <rect class="bar" style="animation-delay:0.44s" x="700.2" y="92.0" width="18.3" height="117.0" rx="2" fill="url(#barGrad)"><title>12/2: 95</title></rect>
-    <rect class="bar" style="animation-delay:0.46s" x="730.7" y="135.1" width="18.3" height="73.9" rx="2" fill="url(#barGrad)"><title>12/9: 60</title></rect>
-    <rect class="bar" style="animation-delay:0.48s" x="761.2" y="115.4" width="18.3" height="93.6" rx="2" fill="url(#barGrad)"><title>12/16: 76</title></rect>
-    <rect class="bar" style="animation-delay:0.50s" x="791.6" y="111.7" width="18.3" height="97.3" rx="2" fill="url(#barGrad)"><title>12/23: 79</title></rect><text x="800.8" y="225" class="axis" text-anchor="middle">12/23</text>
-    <path class="line" d="M39.2,202.0 L69.7,199.6 L100.2,196.9 L130.6,185.0 L161.1,182.4 L191.5,180.9 L222.0,179.5 L252.5,173.9 L282.9,172.3 L313.4,170.6 L343.8,168.9 L374.3,166.2 L404.8,164.1 L435.2,164.1 L465.7,164.1 L496.2,164.1 L526.6,164.1 L557.1,163.9 L587.5,161.4 L618.0,155.9 L648.5,149.8 L678.9,138.3 L709.4,124.1 L739.8,115.1 L770.3,103.8 L800.8,92.0" fill="none" stroke="#f0a8ff" stroke-width="2" stroke-linejoin="round" pathLength="1"/>
+    <rect class="bar" style="animation-delay:0.00s" x="30.1" y="154.2" width="18.3" height="54.8" rx="2" fill="url(#barGrad)"><title>7/2: 45</title></rect>
+    <rect class="bar" style="animation-delay:0.02s" x="60.6" y="195.6" width="18.3" height="13.4" rx="2" fill="url(#barGrad)"><title>7/9: 11</title></rect><text x="69.7" y="225" class="axis" text-anchor="middle">7/9</text>
+    <rect class="bar" style="animation-delay:0.04s" x="91.0" y="181.0" width="18.3" height="28.0" rx="2" fill="url(#barGrad)"><title>7/16: 23</title></rect>
+    <rect class="bar" style="animation-delay:0.06s" x="121.5" y="117.6" width="18.3" height="91.4" rx="2" fill="url(#barGrad)"><title>7/23: 75</title></rect>
+    <rect class="bar" style="animation-delay:0.08s" x="151.9" y="185.8" width="18.3" height="23.2" rx="2" fill="url(#barGrad)"><title>7/30: 19</title></rect>
+    <rect class="bar" style="animation-delay:0.10s" x="182.4" y="194.4" width="18.3" height="14.6" rx="2" fill="url(#barGrad)"><title>8/6: 12</title></rect><text x="191.5" y="225" class="axis" text-anchor="middle">8/6</text>
+    <rect class="bar" style="animation-delay:0.12s" x="212.9" y="196.8" width="18.3" height="12.2" rx="2" fill="url(#barGrad)"><title>8/13: 10</title></rect>
+    <rect class="bar" style="animation-delay:0.14s" x="243.3" y="165.1" width="18.3" height="43.9" rx="2" fill="url(#barGrad)"><title>8/20: 36</title></rect>
+    <rect class="bar" style="animation-delay:0.16s" x="273.8" y="200.5" width="18.3" height="8.5" rx="2" fill="url(#barGrad)"><title>8/27: 7</title></rect>
+    <rect class="bar" style="animation-delay:0.18s" x="304.2" y="193.2" width="18.3" height="15.8" rx="2" fill="url(#barGrad)"><title>9/3: 13</title></rect><text x="313.4" y="225" class="axis" text-anchor="middle">9/3</text>
+    <rect class="bar" style="animation-delay:0.20s" x="334.7" y="193.2" width="18.3" height="15.8" rx="2" fill="url(#barGrad)"><title>9/10: 13</title></rect>
+    <rect class="bar" style="animation-delay:0.22s" x="365.2" y="190.7" width="18.3" height="18.3" rx="2" fill="url(#barGrad)"><title>9/17: 15</title></rect>
+    <rect class="bar" style="animation-delay:0.24s" x="395.6" y="191.9" width="18.3" height="17.1" rx="2" fill="url(#barGrad)"><title>9/24: 14</title></rect>
+    <rect class="bar" style="animation-delay:0.26s" x="426.1" y="209.0" width="18.3" height="0.0" rx="2" fill="url(#barGrad)"><title>10/1: 0</title></rect><text x="435.2" y="225" class="axis" text-anchor="middle">10/1</text>
+    <rect class="bar" style="animation-delay:0.28s" x="456.6" y="209.0" width="18.3" height="0.0" rx="2" fill="url(#barGrad)"><title>10/8: 0</title></rect>
+    <rect class="bar" style="animation-delay:0.30s" x="487.0" y="209.0" width="18.3" height="0.0" rx="2" fill="url(#barGrad)"><title>10/15: 0</title></rect>
+    <rect class="bar" style="animation-delay:0.32s" x="517.5" y="209.0" width="18.3" height="0.0" rx="2" fill="url(#barGrad)"><title>10/22: 0</title></rect>
+    <rect class="bar" style="animation-delay:0.34s" x="547.9" y="207.8" width="18.3" height="1.2" rx="2" fill="url(#barGrad)"><title>10/29: 1</title></rect><text x="557.1" y="225" class="axis" text-anchor="middle">10/29</text>
+    <rect class="bar" style="animation-delay:0.36s" x="578.4" y="182.2" width="18.3" height="26.8" rx="2" fill="url(#barGrad)"><title>11/5: 22</title></rect>
+    <rect class="bar" style="animation-delay:0.38s" x="608.9" y="162.7" width="18.3" height="46.3" rx="2" fill="url(#barGrad)"><title>11/12: 38</title></rect>
+    <rect class="bar" style="animation-delay:0.40s" x="639.3" y="161.5" width="18.3" height="47.5" rx="2" fill="url(#barGrad)"><title>11/19: 39</title></rect>
+    <rect class="bar" style="animation-delay:0.42s" x="669.8" y="100.5" width="18.3" height="108.5" rx="2" fill="url(#barGrad)"><title>11/26: 89</title></rect><text x="678.9" y="225" class="axis" text-anchor="middle">11/26</text>
+    <rect class="bar" style="animation-delay:0.44s" x="700.2" y="92.0" width="18.3" height="117.0" rx="2" fill="url(#barGrad)"><title>12/3: 96</title></rect>
+    <rect class="bar" style="animation-delay:0.46s" x="730.7" y="131.0" width="18.3" height="78.0" rx="2" fill="url(#barGrad)"><title>12/10: 64</title></rect>
+    <rect class="bar" style="animation-delay:0.48s" x="761.2" y="121.3" width="18.3" height="87.8" rx="2" fill="url(#barGrad)"><title>12/17: 72</title></rect>
+    <rect class="bar" style="animation-delay:0.50s" x="791.6" y="133.4" width="18.3" height="75.6" rx="2" fill="url(#barGrad)"><title>12/24: 62</title></rect><text x="800.8" y="225" class="axis" text-anchor="middle">12/24</text>
+    <path class="line" d="M39.2,202.2 L69.7,200.6 L100.2,197.1 L130.6,185.8 L161.1,182.9 L191.5,181.1 L222.0,179.6 L252.5,174.2 L282.9,173.1 L313.4,171.2 L343.8,169.2 L374.3,166.9 L404.8,164.8 L435.2,164.8 L465.7,164.8 L496.2,164.8 L526.6,164.8 L557.1,164.7 L587.5,161.4 L618.0,155.6 L648.5,149.7 L678.9,136.3 L709.4,121.9 L739.8,112.2 L770.3,101.3 L800.8,92.0" fill="none" stroke="#f0a8ff" stroke-width="2" stroke-linejoin="round" pathLength="1"/>
     <circle cx="800.8" cy="92.0" r="3" fill="#f0a8ff"/>
   </g>
   
